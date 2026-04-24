@@ -1,0 +1,33 @@
+@charset "UTF-8";
+body {
+    background-color: #D6FFF6;
+}
+.content_wrap {
+    width: 70%;
+    margin-left: 15%;
+    margin-right: 15%;
+    color: #ffffff;
+}
+.content_wrap .header_top {
+    width: 100%;
+    height: 100px;
+    background-color: #4DCCBD;
+    font-size: 36px;
+    color: #ffffff;
+}
+.content_wrap .nav_bar {
+    background-color: #2A2B2A;
+    height: 50px;
+    width: 100%;
+    color: #ffffff;
+}
+.content_wrap .content {
+    height: 400px;
+    width: 100%;
+    background-color: #C6878F;
+}
+.content_wrap .footer_bottom {
+    height: 100px;
+    width: 100%;
+    background-color: #4DCCBD;
+}
